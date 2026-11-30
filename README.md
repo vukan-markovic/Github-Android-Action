@@ -1,3 +1,11 @@
 # Github-Android-Action
 
-Android Github Action that builds Android project, set up JDK 1.8, run unit tests and build debug APK
+Android GitHub Action that builds Android projects, sets up **JDK 17**, runs unit tests, and generates debug APKs.
+
+## Usage
+```yaml
+- name: Run Android Build & Test
+  uses: vukan-markovic/Github-Android-Action@main
+  with:
+    args: ./gradlew build
+```
